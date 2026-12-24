@@ -1,0 +1,88 @@
+/* ==========================================================================
+   ISMO Design System Tokens
+   Extracted directly from Firegard / Fire Services active Elementor Kit #13
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --color-primary: #220e01;
+  --color-secondary: #f4eed8;
+  --color-text: #84786f;
+  --color-accent: #fa7629;
+  --color-accent-hover: #e5641a;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-bg-page: #f8f4ef;
+  --color-divider-light: rgba(34, 14, 1, 0.1);
+  --color-divider-dark: rgba(255, 255, 255, 0.1);
+  --color-glass-dark: rgba(34, 14, 1, 0.62);
+
+  /* Typography */
+  --font-primary: var(--font-anek-bangla), "Anek Bangla", sans-serif;
+  --font-size-hero: 68px;
+  --font-size-h2: 50px;
+  --font-size-h3: 22px;
+  --font-size-check: 20px;
+  --font-size-body: 18px;
+  --font-size-nav: 16px;
+  --font-size-btn: 16px;
+  --font-size-eyebrow: 14px;
+  --font-size-metric: 56px;
+  --font-size-step-num: 50px;
+  --font-size-circle-stat: 30px;
+  --font-size-highlight-stat: 34px;
+
+  /* Layout & Spacing */
+  --container-max-width: 1300px;
+  --section-outer-max-width: 1820px;
+  --section-gutter-x: 24px;
+  --section-pad-y: 100px;
+  --section-header-gap: 60px;
+  --grid-gap: 30px;
+  --header-height: 80px;
+  --topbar-pad-y: 5px;
+
+  /* Border Radii */
+  --radius-section: 30px;
+  --radius-process: 40px;
+  --radius-card: 20px;
+  --radius-pill: 100px;
+  --radius-btn: 50px;
+  --radius-mobile-toggle: 8px;
+
+  /* Shadows & Motion */
+  --shadow-dropdown: 0 18px 40px rgba(34, 14, 1, 0.18);
+  --shadow-floating: 0 14px 32px rgba(34, 14, 1, 0.18);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-drawer: cubic-bezier(0.6, 0.1, 0.68, 0.53);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --font-size-hero: 48px;
+    --font-size-h2: 42px;
+    --font-size-h3: 20px;
+    --font-size-body: 16px;
+    --font-size-metric: 44px;
+    --font-size-step-num: 40px;
+    --font-size-circle-stat: 20px;
+    --section-gutter-x: 0px;
+    --section-pad-y: 70px;
+    --section-header-gap: 40px;
+    --header-height: 60px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --container-max-width: 767px;
+    --font-size-hero: 34px;
+    --font-size-h2: 32px;
+    --font-size-body: 16px;
+    --font-size-metric: 40px;
+    --font-size-step-num: 34px;
+    --font-size-circle-stat: 18px;
+    --section-pad-y: 60px;
+    --section-header-gap: 32px;
+  }
+}

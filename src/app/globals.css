@@ -1,0 +1,327 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@layer base {
+  html,
+  body {
+    width: 100%;
+    overflow-x: clip;
+    background-color: var(--color-bg-page);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-body);
+    font-weight: 400;
+    line-height: 1.6em;
+    letter-spacing: 0em;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-primary);
+    color: var(--color-primary);
+    margin: 0;
+  }
+}
+
+/* ==========================================================================
+   Shared Layout Primitives (Reference Exact Geometry)
+   ========================================================================== */
+
+.ismo-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.ismo-section {
+  padding-top: var(--section-pad-y);
+  padding-bottom: var(--section-pad-y);
+}
+
+.ismo-rounded-band {
+  width: calc(100% - (var(--section-gutter-x) * 2));
+  max-width: var(--section-outer-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: var(--radius-section);
+  overflow: hidden;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .ismo-rounded-band {
+    width: 100%;
+    border-radius: 0;
+  }
+  .ismo-rounded-band-mobile-keep {
+    width: calc(100% - 20px);
+    border-radius: 24px;
+  }
+}
+
+/* Subtle dot-grid texture used on #220E01 dark bands (Hero, Testimonials, Inner Banner) */
+.ismo-dark-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.25px, transparent 1.25px);
+  background-size: 16px 16px;
+}
+
+/* Warm radial corner glow matching hero-shape-1.svg & hero-shape-2.svg */
+.ismo-dark-surface {
+  background-color: var(--color-primary);
+  background-image:
+    radial-gradient(circle at 6% 8%, rgba(250, 118, 41, 0.14) 0%, rgba(250, 118, 41, 0) 32%),
+    radial-gradient(circle at 96% 92%, rgba(250, 118, 41, 0.12) 0%, rgba(250, 118, 41, 0) 30%);
+}
+
+/* ==========================================================================
+   Typography Utilities
+   ========================================================================== */
+
+.ismo-eyebrow {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-left: 18px;
+  font-size: var(--font-size-eyebrow);
+  font-weight: 600;
+  line-height: 1.3em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.ismo-eyebrow::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+}
+
+.ismo-hero-h1 {
+  font-size: var(--font-size-hero);
+  font-weight: 600;
+  line-height: 1.1em;
+  letter-spacing: -0.02em;
+}
+
+.ismo-h2 {
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: 1.2em;
+  letter-spacing: -0.02em;
+}
+
+.ismo-h3 {
+  font-size: var(--font-size-h3);
+  font-weight: 600;
+  line-height: 1.2em;
+  letter-spacing: 0em;
+}
+
+/* ==========================================================================
+   Signature Pill CTA Button (.btn-default & .highlighted-btn)
+   Right-to-left wipe fill over 0.4s ease-in-out
+   ========================================================================== */
+
+.ismo-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 50px;
+  padding: 5px 5px 5px 20px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-btn);
+  font-weight: 700;
+  line-height: 1em;
+  letter-spacing: 0em;
+  text-transform: capitalize;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.45s ease-in-out, background-color 0.45s ease-in-out;
+  white-space: nowrap;
+}
+
+.ismo-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 0%;
+  height: 100%;
+  background-color: var(--color-primary);
+  z-index: -1;
+  transition: width 0.4s ease-in-out, left 0.4s ease-in-out, right 0.4s ease-in-out;
+}
+
+.ismo-btn:hover::after,
+.ismo-btn:focus-visible::after {
+  right: auto;
+  left: 0;
+  width: 100%;
+}
+
+.ismo-btn .ismo-btn-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  flex-shrink: 0;
+  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out, transform 0.35s ease;
+}
+
+.ismo-btn:hover .ismo-btn-circle {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  transform: translateX(2px);
+}
+
+/* Variant for Dark Backgrounds (Hero, Testimonials) */
+.ismo-btn-on-dark::after {
+  background-color: var(--color-white);
+}
+
+.ismo-btn-on-dark:hover,
+.ismo-btn-on-dark:focus-visible {
+  color: var(--color-primary);
+}
+
+.ismo-btn-on-dark:hover .ismo-btn-circle {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+@media (max-width: 1024px) {
+  .ismo-btn {
+    padding: 5px 5px 5px 15px;
+  }
+}
+
+@media (max-width: 991px) {
+  .ismo-btn .ismo-btn-circle {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+/* ==========================================================================
+   Service Card Upward Wipe Hover (.hover_from_bottom)
+   ========================================================================== */
+
+.ismo-service-card {
+  position: relative;
+  background-color: var(--color-white);
+  border-radius: var(--radius-card);
+  padding: 34px 28px 30px;
+  overflow: hidden;
+  z-index: 1;
+  transition: transform 0.4s var(--ease-smooth), box-shadow 0.4s var(--ease-smooth);
+}
+
+.ismo-service-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 100%;
+  background-color: var(--color-accent);
+  z-index: -1;
+  transition: top 0.6s ease;
+}
+
+.ismo-service-card:hover::before,
+.ismo-service-card:focus-within::before {
+  top: 0%;
+}
+
+.ismo-service-card .ismo-service-icon,
+.ismo-service-card .ismo-service-title,
+.ismo-service-card .ismo-service-desc {
+  transition: color 0.4s ease;
+}
+
+.ismo-service-card:hover .ismo-service-icon,
+.ismo-service-card:hover .ismo-service-title,
+.ismo-service-card:hover .ismo-service-desc,
+.ismo-service-card:focus-within .ismo-service-icon,
+.ismo-service-card:focus-within .ismo-service-title,
+.ismo-service-card:focus-within .ismo-service-desc {
+  color: var(--color-white);
+}
+
+.ismo-service-card .ismo-service-arrow {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.4s ease, transform 0.35s ease;
+}
+
+.ismo-service-card:hover .ismo-service-arrow,
+.ismo-service-card:focus-within .ismo-service-arrow {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================================================
+   Diagonal Shiny Glass Hover Effect (.at-shiny-glass-effect)
+   ========================================================================== */
+
+.ismo-glass-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.ismo-glass-sheen::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+  pointer-events: none;
+  z-index: 4;
+}
+
+.ismo-glass-sheen:hover::after {
+  left: 140%;
+  transition: left 0.6s linear;
+}
