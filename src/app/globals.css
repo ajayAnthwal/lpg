@@ -116,7 +116,7 @@
   mask-image: radial-gradient(circle at 90% 18%, #000 0%, transparent 52%);
 }
 
-.ismo-dark-dots > * {
+.ismo-dark-dots > .ismo-container {
   position: relative;
   z-index: 1;
 }

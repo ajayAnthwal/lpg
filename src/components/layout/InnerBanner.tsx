@@ -25,7 +25,7 @@ export function InnerBanner({ title, breadcrumbLabel, subtitle }: InnerBannerPro
         aria-hidden="true"
       />
 
-      <div className="ismo-container">
+      <div className="ismo-container relative z-10">
         <Reveal>
           <div className="max-w-[820px] flex flex-col gap-5">
             <nav

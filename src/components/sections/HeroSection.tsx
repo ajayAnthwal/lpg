@@ -29,7 +29,7 @@ export function HeroSection() {
         aria-hidden="true"
       />
 
-      <div className="ismo-container grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-0">
+      <div className="ismo-container relative z-10 grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-0">
         {/* Left Content Column */}
         <div className="lg:col-span-6 flex flex-col gap-[12px] pb-4 lg:pb-[74px] lg:pr-8">
           <Reveal delay={0.05}>
