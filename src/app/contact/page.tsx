@@ -5,6 +5,8 @@ import { ContactForm } from "@/components/ui/ContactForm";
 import { SITE_INFO } from "@/data/site";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/animations/motion";
+import { DeepGuideSections } from "@/components/sections/DeepGuideSections";
+import { CONTACT_DEEP_GUIDE } from "@/data/guides/contactGuide";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -109,6 +111,8 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <DeepGuideSections guide={CONTACT_DEEP_GUIDE} />
     </>
   );
 }

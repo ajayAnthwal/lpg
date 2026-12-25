@@ -17,6 +17,8 @@ import { SITE_INFO } from "@/data/site";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PillButton } from "@/components/ui/Button";
 import { ImageReveal, Reveal } from "@/animations/motion";
+import { DeepGuideSections } from "@/components/sections/DeepGuideSections";
+import { LPG_DEEP_GUIDE } from "@/data/guides/lpgGuide";
 
 export const metadata: Metadata = {
   title: "LPG Solutions",
@@ -247,6 +249,8 @@ export default function LpgSolutionsPage() {
           </div>
         </div>
       </section>
+
+      <DeepGuideSections guide={LPG_DEEP_GUIDE} />
     </>
   );
 }

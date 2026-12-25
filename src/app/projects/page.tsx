@@ -19,6 +19,8 @@ import type { DivisionKey } from "@/types";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PillButton } from "@/components/ui/Button";
 import { Reveal } from "@/animations/motion";
+import { DeepGuideSections } from "@/components/sections/DeepGuideSections";
+import { PROJECTS_DEEP_GUIDE } from "@/data/guides/projectsGuide";
 import { cn } from "@/lib/cn";
 
 const FILTERS: Array<{ label: string; value: "all" | DivisionKey }> = [
@@ -219,6 +221,8 @@ export default function ProjectsPage() {
           </div>
         </div>
       </section>
+
+      <DeepGuideSections guide={PROJECTS_DEEP_GUIDE} />
     </>
   );
 }

@@ -15,6 +15,8 @@ import { SITE_INFO } from "@/data/site";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PillButton } from "@/components/ui/Button";
 import { ImageReveal, Reveal } from "@/animations/motion";
+import { DeepGuideSections } from "@/components/sections/DeepGuideSections";
+import { APPLIANCES_DEEP_GUIDE } from "@/data/guides/appliancesGuide";
 
 export const metadata: Metadata = {
   title: "Gas Appliances & Kitchen Solutions",
@@ -292,6 +294,8 @@ export default function GasAppliancesPage() {
           </div>
         </div>
       </section>
+
+      <DeepGuideSections guide={APPLIANCES_DEEP_GUIDE} />
     </>
   );
 }

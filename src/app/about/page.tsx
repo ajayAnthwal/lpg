@@ -18,6 +18,8 @@ import { InnerBanner } from "@/components/layout/InnerBanner";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PillButton } from "@/components/ui/Button";
 import { ImageReveal, Reveal } from "@/animations/motion";
+import { DeepGuideSections } from "@/components/sections/DeepGuideSections";
+import { ABOUT_DEEP_GUIDE } from "@/data/guides/aboutGuide";
 import { SITE_INFO } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -367,6 +369,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <DeepGuideSections guide={ABOUT_DEEP_GUIDE} />
     </>
   );
 }

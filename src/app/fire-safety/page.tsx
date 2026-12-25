@@ -16,6 +16,8 @@ import { SITE_INFO } from "@/data/site";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PillButton } from "@/components/ui/Button";
 import { ImageReveal, Reveal } from "@/animations/motion";
+import { DeepGuideSections } from "@/components/sections/DeepGuideSections";
+import { FIRE_SAFETY_DEEP_GUIDE } from "@/data/guides/fireSafetyGuide";
 
 export const metadata: Metadata = {
   title: "Fire Alarm & Firefighting Solutions",
@@ -254,6 +256,8 @@ export default function FireSafetyPage() {
           </div>
         </div>
       </section>
+
+      <DeepGuideSections guide={FIRE_SAFETY_DEEP_GUIDE} />
     </>
   );
 }
