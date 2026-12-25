@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChevronRight, Sparkles } from "lucide-react";
 import { Reveal } from "@/animations/motion";
 
 interface InnerBannerProps {
@@ -8,31 +9,46 @@ interface InnerBannerProps {
 }
 
 /**
- * Mirrors reference `/about-us/` and `/services/` inner banner (`border-radius: 30px`,
- * `#220E01` dark surface with dot grid & warm corner glows, 68px H1 + breadcrumb trail).
+ * Elevated inner-page opening banner matching the creative dark hero theme:
+ * deep espresso gradient, warm ambient amber glow, subtle architectural grid,
+ * crisp pill breadcrumb, and bottom accent hairline.
  */
 export function InnerBanner({ title, breadcrumbLabel, subtitle }: InnerBannerProps) {
   return (
-    <section className="ismo-rounded-band ismo-dark-surface ismo-dark-dots py-16 lg:py-[100px] px-[10px]">
+    <section className="ismo-rounded-band ismo-dark-surface ismo-dark-dots py-14 lg:py-[92px] px-[10px]">
+      <div
+        className="pointer-events-none absolute -top-20 right-[6%] h-[260px] w-[260px] rounded-full bg-[var(--color-accent)]/16 blur-[90px]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-[1px] bg-gradient-to-r from-transparent via-[var(--color-accent)]/40 to-transparent"
+        aria-hidden="true"
+      />
+
       <div className="ismo-container">
         <Reveal>
-          <div className="max-w-[780px] flex flex-col gap-5">
-            <h1 className="ismo-hero-h1 !leading-[1.2em] text-white">{title}</h1>
+          <div className="max-w-[820px] flex flex-col gap-5">
             <nav
               aria-label="Breadcrumb"
-              className="flex items-center gap-2 text-[18px] leading-[1.4em] text-white/90"
+              className="inline-flex w-fit flex-wrap items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.06] px-4 py-1.5 text-[14px] font-medium text-white/85 backdrop-blur-sm"
             >
+              <Sparkles className="h-3.5 w-3.5 text-[var(--color-accent)] mr-1" />
               <Link
                 href="/"
                 className="hover:text-[var(--color-accent)] transition-colors"
               >
                 Home
               </Link>
-              <span className="text-white/50">/</span>
-              <span className="text-[var(--color-accent)]">{breadcrumbLabel}</span>
+              <ChevronRight className="h-3.5 w-3.5 text-white/40" />
+              <span className="text-[var(--color-accent)] font-semibold">
+                {breadcrumbLabel}
+              </span>
             </nav>
+
+            <h1 className="ismo-hero-h1 !leading-[1.16em] text-white">{title}</h1>
+
             {subtitle && (
-              <p className="text-[18px] leading-[1.6em] text-white/80 max-w-[660px]">
+              <p className="text-[17px] lg:text-[18px] leading-[1.65em] text-white/82 max-w-[690px]">
                 {subtitle}
               </p>
             )}

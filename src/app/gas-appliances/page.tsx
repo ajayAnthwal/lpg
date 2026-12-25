@@ -24,24 +24,24 @@ export const metadata: Metadata = {
 
 const SPOTLIGHTS = [
   {
-    title: "Gas Cookers & Ranges",
-    desc: "Safe LPG hookup, injector tuning, hose replacement, and blue-flame balancing for 4, 5 & 6-burner domestic and commercial cookers.",
-    image: "/images/what-we-do-gas-cooker.jpg",
-    alt: "Clean blue gas cooker burner flame",
+    title: "Freestanding Gas Cookers & Ranges",
+    desc: "Safe LPG connection, injector tuning, anti-tip stability check, flexible braided hose fitting, and blue-flame balancing for 4, 5 & 6-burner freestanding stainless-steel gas cookers with ovens.",
+    image: "/images/freestanding-gas-cooker-oven.jpg",
+    alt: "Modern freestanding 5-burner stainless-steel gas cooker with built-in oven and crisp blue LPG flames",
     href: "/services/gas-cookers",
   },
   {
     title: "Built-in Gas Hobs",
-    desc: "Flush tempered-glass and stainless hob integration with concealed cabinet gas routing and accessible brass isolation valves.",
+    desc: "Flush tempered-glass and stainless hob integration with concealed cabinet gas routing, twin-zone wok calibration, and accessible brass isolation valves.",
     image: "/images/about-kitchen-overlap.jpg",
-    alt: "Modern Dubai kitchen built-in black glass gas hob",
+    alt: "Modern Dubai kitchen built-in black glass 5-burner gas hob",
     href: "/services/built-in-gas-hobs",
   },
   {
     title: "Gas & Built-in Ovens",
-    desc: "Precision pressure matching, rear heat-clearance routing, ventilation checks, and safety thermocouple verification for ovens.",
+    desc: "Precision pressure matching, rear heat-clearance routing, cabinet ventilation checks, and safety thermocouple verification for freestanding and built-in gas ovens.",
     image: "/images/feature-kitchen-hobs.jpg",
-    alt: "Kitchen gas cooking appliance flame test",
+    alt: "Stainless-steel multi-burner gas cooker and oven range with blue LPG flame",
     href: "/services/built-in-ovens",
   },
 ];

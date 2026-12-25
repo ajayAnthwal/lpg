@@ -284,8 +284,8 @@ export const ALL_SERVICES: DetailedServiceItem[] = [
     summary:
       "Professional installation, orifice conversion, flame balancing, and gas leak testing for freestanding domestic and commercial gas cookers.",
     division: "appliances",
-    image: "/images/about-kitchen-overlap.jpg",
-    imageAlt: "Freestanding and built-in gas cooker flames balanced for safe LPG cooking",
+    image: "/images/freestanding-gas-cooker-oven.jpg",
+    imageAlt: "Freestanding 5-burner stainless-steel gas cooker and glass-door oven with clean blue LPG flames",
     deliverables: [
       "Freestanding 4-burner, 5-burner, and 6-burner gas cooker hookup",
       "LPG nozzle/injector conversion and air-shutter flame tuning",
@@ -307,7 +307,7 @@ export const ALL_SERVICES: DetailedServiceItem[] = [
       "Clean countertop fitting, braided flex coupling, and isolation valve installation for multi-burner gas hobs.",
     division: "appliances",
     image: "/images/feature-kitchen-hobs.jpg",
-    imageAlt: "Stainless kettle heating over clean blue LPG gas hob flame",
+    imageAlt: "Stainless-steel multi-burner gas cooker and oven range with calibrated blue flame",
     deliverables: [
       "Countertop gas hob placement, sealing, and bracket clamping",
       "Low-pressure LPG supply hookup with brass isolation valve",
@@ -350,8 +350,8 @@ export const ALL_SERVICES: DetailedServiceItem[] = [
     summary:
       "Precision pressure regulation, ventilation checks, and thermal safety testing for standalone and range gas ovens.",
     division: "appliances",
-    image: "/images/what-we-do-gas-cooker.jpg",
-    imageAlt: "Clean blue gas burner flame inside properly tuned LPG oven system",
+    image: "/images/freestanding-gas-cooker-oven.jpg",
+    imageAlt: "Clean blue burner flames on a freestanding 5-burner gas cooker and oven",
     deliverables: [
       "Standalone and heavy-duty commercial gas oven connection",
       "Thermostat accuracy, pilot burner, and flame calibration",
@@ -439,8 +439,8 @@ export const ALL_SERVICES: DetailedServiceItem[] = [
     summary:
       "Routine burner servicing, regulator replacement, thermocouple checks, and pressure inspection for uninterrupted kitchen safety.",
     division: "appliances",
-    image: "/images/feature-kitchen-hobs.jpg",
-    imageAlt: "Clean blue burner flame following professional gas appliance maintenance",
+    image: "/images/freestanding-gas-cooker-oven.jpg",
+    imageAlt: "Modern freestanding gas cooker and built-in oven maintained for safe LPG combustion",
     deliverables: [
       "Periodic cleaning and descaling of burner jets and caps",
       "Thermocouple, spark igniter, and control valve replacement",

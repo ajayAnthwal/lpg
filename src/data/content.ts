@@ -140,9 +140,9 @@ export const TEAM_DIVISIONS: TeamDivisionCard[] = [
   {
     id: "kitchen-crew",
     title: "Kitchen Gas Specialists",
-    subtitle: "Cookers, Built-in Hobs & Ovens",
+    subtitle: "Freestanding Cookers, Hobs & Ovens",
     image: "/images/feature-kitchen-hobs.jpg",
-    imageAlt: "Built-in gas hob and built-in oven kitchen gas installation",
+    imageAlt: "Stainless-steel gas cooker and built-in oven kitchen gas installation",
     href: "/gas-appliances",
   },
   {
@@ -314,8 +314,8 @@ export const PROJECT_SHOWCASE: ProjectCase[] = [
       "Full multi-burner simultaneous pressure stability check",
       "Floor-level LPG leak detector calibration & alarm check",
     ],
-    image: "/images/what-we-do-gas-cooker.jpg",
-    imageAlt: "High-efficiency blue gas burner flame for commercial kitchen gas ranges",
+    image: "/images/freestanding-gas-cooker-oven.jpg",
+    imageAlt: "Modern freestanding 5-burner stainless-steel gas cooker and glass-door oven",
   },
   {
     id: "proj-gas-pipeline-retrofit",

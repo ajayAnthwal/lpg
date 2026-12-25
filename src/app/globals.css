@@ -68,18 +68,57 @@
   }
 }
 
-/* Subtle dot-grid texture used on #220E01 dark bands (Hero, Testimonials, Inner Banner) */
-.ismo-dark-dots {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.25px, transparent 1.25px);
-  background-size: 16px 16px;
+/* ==========================================================================
+   Creative Dark Surface (Hero, Testimonials, Inner Banners, Footer)
+   Uses isolated pseudo-elements so subtle texture NEVER tiles glow gradients
+   ========================================================================== */
+
+.ismo-dark-surface {
+  position: relative;
+  background-color: #190a02;
+  background-image:
+    radial-gradient(ellipse 62% 55% at 82% 24%, rgba(250, 118, 41, 0.26) 0%, rgba(250, 118, 41, 0.07) 45%, rgba(25, 10, 2, 0) 72%),
+    radial-gradient(ellipse 52% 48% at 10% 8%, rgba(250, 118, 41, 0.16) 0%, rgba(250, 118, 41, 0) 65%),
+    radial-gradient(ellipse 46% 42% at 92% 95%, rgba(255, 152, 82, 0.14) 0%, rgba(25, 10, 2, 0) 68%),
+    linear-gradient(135deg, #271103 0%, #1d0c02 48%, #130601 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
 }
 
-/* Warm radial corner glow matching hero-shape-1.svg & hero-shape-2.svg */
-.ismo-dark-surface {
-  background-color: var(--color-primary);
+.ismo-dark-dots {
+  isolation: isolate;
+}
+
+.ismo-dark-dots::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
   background-image:
-    radial-gradient(circle at 6% 8%, rgba(250, 118, 41, 0.14) 0%, rgba(250, 118, 41, 0) 32%),
-    radial-gradient(circle at 96% 92%, rgba(250, 118, 41, 0.12) 0%, rgba(250, 118, 41, 0) 30%);
+    linear-gradient(rgba(255, 255, 255, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse 85% 80% at 65% 45%, #000 0%, rgba(0, 0, 0, 0.35) 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 85% 80% at 65% 45%, #000 0%, rgba(0, 0, 0, 0.35) 58%, transparent 100%);
+}
+
+.ismo-dark-dots::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: radial-gradient(rgba(250, 118, 41, 0.18) 1.15px, transparent 1.15px);
+  background-size: 28px 28px;
+  opacity: 0.28;
+  -webkit-mask-image: radial-gradient(circle at 90% 18%, #000 0%, transparent 52%);
+  mask-image: radial-gradient(circle at 90% 18%, #000 0%, transparent 52%);
+}
+
+.ismo-dark-dots > * {
+  position: relative;
+  z-index: 1;
 }
 
 /* ==========================================================================

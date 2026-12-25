@@ -58,9 +58,9 @@ export const FEATURE_CARDS: FeatureCardItem[] = [
     number: "02",
     title: "Gas Cookers, Hobs & Kitchen Solutions",
     description:
-      "Precision indoor kitchen gas piping and seamless hookups for gas cookers, built-in hobs, built-in ovens, and commercial ranges.",
+      "Precision indoor kitchen gas piping and seamless hookups for freestanding 4/5/6-burner gas cookers, built-in hobs, built-in ovens, and commercial ranges.",
     image: "/images/feature-kitchen-hobs.jpg",
-    imageAlt: "Modern UAE kitchen with built-in gas hob and built-in oven",
+    imageAlt: "Stainless-steel multi-burner gas cooker and built-in oven in modern UAE kitchen",
     href: "/gas-appliances",
   },
   {
