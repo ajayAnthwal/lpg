@@ -34,7 +34,7 @@ export function HeroSection() {
         <div className="lg:col-span-6 flex flex-col gap-[12px] pb-4 lg:pb-[74px] lg:pr-8">
           <Reveal delay={0.05}>
             <div className="inline-flex flex-wrap items-center gap-2.5">
-              <Eyebrow>ISMO GAS PIPELINE &amp; SAFETY</Eyebrow>
+              <Eyebrow>ISMO GAS PIPELINE &amp; SAFETY SYSTEMS</Eyebrow>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-[12px] font-semibold text-white/90 backdrop-blur-sm">
                 <Sparkles className="h-3.5 w-3.5 text-[var(--color-accent)]" />
                 <span>Dubai &amp; UAE</span>
@@ -83,7 +83,7 @@ export function HeroSection() {
               <div className="flex items-center gap-2.5 rounded-[14px] bg-white/[0.05] border border-white/10 px-3.5 py-2.5 backdrop-blur-sm">
                 <Flame className="h-4 w-4 shrink-0 text-[var(--color-accent)]" />
                 <span className="text-[13px] lg:text-[14px] font-medium text-white/95 leading-snug">
-                  LPG Pipelines &amp; Central Gas
+                  LPG PIPELINE &amp; CENTRAL GAS SYSTEMS
                 </span>
               </div>
               <div className="flex items-center gap-2.5 rounded-[14px] bg-white/[0.05] border border-white/10 px-3.5 py-2.5 backdrop-blur-sm">

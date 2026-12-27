@@ -95,8 +95,8 @@ export const ALL_SERVICES: DetailedServiceItem[] = [
     summary:
       "Engineered central distribution networks tailored for residential villas, multi-unit towers, hospitality venues, and industrial facilities.",
     division: "lpg",
-    image: "/images/funfact-regulators-sensors.jpg",
-    imageAlt: "Central LPG gas pipeline regulators, shutoff valves, and monitoring gauges",
+    image: "/images/lpg-central-tank-system.jpg",
+    imageAlt: "Above-ground LPG central gas storage tank with fire deluge piping and safety signage",
     deliverables: [
       "Load calculation and central LPG piping schematic design",
       "Main supply risers, branch distribution lines, and meter cabinets",

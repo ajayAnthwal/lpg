@@ -10,7 +10,7 @@ export const HERO_SERVICE_CARDS: ServiceDivisionCard[] = [
     id: "lpg-central",
     title: "LPG Central Gas Systems",
     description:
-      "End-to-end central LPG tank design, underground and riser piping, commissioning, and ongoing maintenance across Dubai & UAE.",
+      "LPG central gas system installation, tank design, underground and riser piping, testing, commissioning, and ongoing maintenance across Dubai & UAE.",
     href: "/services/lpg-central-gas-system-design-installation-maintenance",
     iconName: "flame",
     division: "lpg",
