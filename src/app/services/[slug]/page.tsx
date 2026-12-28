@@ -81,15 +81,25 @@ export default async function ServiceDetailPage({
         <div className="ismo-container grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left Detailed Engineering Content (8 cols) */}
           <div className="lg:col-span-8 flex flex-col gap-10">
-            <ImageReveal className="rounded-[var(--radius-section)] overflow-hidden shadow-md ismo-glass-sheen">
-              <div className="relative aspect-[16/10] w-full">
+            <ImageReveal className="rounded-[var(--radius-section)] overflow-hidden shadow-md ismo-glass-sheen bg-[var(--color-secondary)]">
+              <div
+                className={
+                  service.image.includes("lpg-central-tank-system")
+                    ? "relative h-[420px] sm:h-[520px] w-full"
+                    : "relative aspect-[16/10] w-full"
+                }
+              >
                 <Image
                   src={service.image}
                   alt={service.imageAlt}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 820px"
-                  className="object-cover"
+                  className={
+                    service.image.includes("lpg-central-tank-system")
+                      ? "object-contain"
+                      : "object-cover"
+                  }
                 />
               </div>
             </ImageReveal>

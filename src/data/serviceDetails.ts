@@ -119,8 +119,8 @@ export const ALL_SERVICES: DetailedServiceItem[] = [
     summary:
       "Above-ground and underground bulk LPG storage tank siting, foundation coordination, safety relief routing, and full commissioning.",
     division: "lpg",
-    image: "/images/feature-lpg-manifold.jpg",
-    imageAlt: "Central LPG bulk storage and manifold cylinder assembly",
+    image: "/images/lpg-central-tank-system.jpg",
+    imageAlt: "Above-ground LPG central gas storage tank with red fire deluge piping and safety signage",
     deliverables: [
       "Tank capacity sizing based on daily/peak LPG consumption",
       "Above-ground or underground siting and clearance review",

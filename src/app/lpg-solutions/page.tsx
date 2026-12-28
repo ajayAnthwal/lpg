@@ -86,14 +86,14 @@ export default function LpgSolutionsPage() {
             </div>
 
             <div className="lg:col-span-6">
-              <ImageReveal className="rounded-[var(--radius-section)] overflow-hidden shadow-md ismo-glass-sheen">
+              <ImageReveal className="rounded-[var(--radius-section)] overflow-hidden shadow-md ismo-glass-sheen bg-[var(--color-secondary)]">
                 <div className="relative aspect-[4/3] w-full">
                   <Image
-                    src="/images/funfact-regulators-sensors.jpg"
-                    alt="Twin-stage LPG pressure regulators, solenoid valve, and digital telemetry sensor"
+                    src="/images/lpg-central-tank-system.jpg"
+                    alt="Above-ground LPG central gas storage tank with fire deluge piping and safety signage"
                     fill
                     sizes="(max-width: 1024px) 100vw, 620px"
-                    className="object-cover"
+                    className="object-contain"
                   />
                 </div>
               </ImageReveal>
